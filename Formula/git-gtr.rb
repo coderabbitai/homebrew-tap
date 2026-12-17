@@ -1,8 +1,8 @@
 class GitGtr < Formula
   desc "Git worktree manager with editor and AI tool integration"
   homepage "https://github.com/coderabbitai/git-worktree-runner"
-  url "https://github.com/coderabbitai/git-worktree-runner/archive/refs/tags/v3.3.0.tar.gz"
-  sha256 "88f28f4c139be10c2edde7748efcaebb72c3f16e2ed784b20799d9d4ca3e4311"
+  url "https://github.com/coderabbitai/git-worktree-runner/archive/refs/tags/v3.3.1.tar.gz"
+  sha256 "bbf47f4de0f1cba79b4b3d94fe07b93e319c35c26e1f1968c016682deb086f2f"
   license "Apache-2.0"
 
   depends_on "git"
